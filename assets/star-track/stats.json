@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-10-25T05:40:11.498Z",
+  "collectedAt": "2026-11-01T07:07:26.390Z",
   "window": {
-    "from": "2025-10-25T05:40:11.498Z",
-    "to": "2026-10-25T05:40:11.498Z"
+    "from": "2025-11-01T07:07:26.390Z",
+    "to": "2026-11-01T07:07:26.390Z"
   },
   "scope": {
     "username": "liyown",
@@ -16,7 +16,7 @@
     "login": "liyown",
     "name": "Evan",
     "createdAt": "2019-09-19T05:18:46Z",
-    "followers": 49,
+    "followers": 48,
     "following": 4,
     "contributedTo": 48,
     "contributions": 483,
@@ -25,34 +25,6 @@
     "pullRequests": 28,
     "reviews": 1,
     "calendar": [
-      {
-        "date": "2025-10-26",
-        "count": 0
-      },
-      {
-        "date": "2025-10-27",
-        "count": 0
-      },
-      {
-        "date": "2025-10-28",
-        "count": 0
-      },
-      {
-        "date": "2025-10-29",
-        "count": 0
-      },
-      {
-        "date": "2025-10-30",
-        "count": 0
-      },
-      {
-        "date": "2025-10-31",
-        "count": 0
-      },
-      {
-        "date": "2025-11-01",
-        "count": 0
-      },
       {
         "date": "2025-11-02",
         "count": 0
@@ -1484,6 +1456,34 @@
       {
         "date": "2026-10-25",
         "count": 0
+      },
+      {
+        "date": "2026-10-26",
+        "count": 0
+      },
+      {
+        "date": "2026-10-27",
+        "count": 0
+      },
+      {
+        "date": "2026-10-28",
+        "count": 0
+      },
+      {
+        "date": "2026-10-29",
+        "count": 0
+      },
+      {
+        "date": "2026-10-30",
+        "count": 0
+      },
+      {
+        "date": "2026-10-31",
+        "count": 0
+      },
+      {
+        "date": "2026-11-01",
+        "count": 0
       }
     ]
   },
@@ -1531,9 +1531,9 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2660,
+      "stars": 2665,
       "forks": 331,
-      "watchers": 5,
+      "watchers": 4,
       "issues": 119,
       "closedIssues": 84,
       "pullRequests": 178,
@@ -1675,7 +1675,7 @@
       "description": "AI 导航是一个现代化的人工智能网站导航系统，致力于帮助用户发现、分享和管理优质的 AI 工具与资源。项目采用最新的 Web 技术栈构建，提供流畅的用户体验和强大的管理功能。",
       "url": "https://github.com/liyown/ai-navigation",
       "language": "TypeScript",
-      "stars": 131,
+      "stars": 130,
       "forks": 70,
       "watchers": 2,
       "issues": 3,
@@ -1711,8 +1711,8 @@
       "description": "TrendPublish: 全自动 AI 内容生成与发布系统 | 微信公众号自动化 | 多源数据抓取 (Twitter/X、网站) | DeepseekAI、千问、讯飞模型 | 智能内容分析排序 | 定时发布 | 多模板支持 | Node.js | TypeScript | AI 技术趋势跟踪工具",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3218,
-      "forks": 452,
+      "stars": 3226,
+      "forks": 454,
       "watchers": 22,
       "issues": 53,
       "closedIssues": 50,
@@ -1804,7 +1804,7 @@
       "stars": 7,
       "forks": 0,
       "watchers": 0,
-      "issues": 1,
+      "issues": 2,
       "closedIssues": 0,
       "pullRequests": 7,
       "mergedPullRequests": 4,
@@ -1945,7 +1945,7 @@
       "description": "Native image workspace for macOS, Windows and Linux. Manage your image storage, process images, sync libraries and repair article links. Rust desktop, CLI and Agent Skill.",
       "url": "https://github.com/liyown/img",
       "language": "Rust",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "watchers": 0,
       "issues": 0,
@@ -2595,8 +2595,8 @@
       "description": "TrendPublish: 全自动 AI 内容生成与发布系统 | 微信公众号自动化 | 多源数据抓取 (Twitter/X、网站) | DeepseekAI、千问、讯飞模型 | 智能内容分析排序 | 定时发布 | 多模板支持 | Node.js | TypeScript | AI 技术趋势跟踪工具",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3218,
-      "forks": 452,
+      "stars": 3226,
+      "forks": 454,
       "watchers": 22,
       "issues": 53,
       "closedIssues": 50,
@@ -2613,9 +2613,9 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2660,
+      "stars": 2665,
       "forks": 331,
-      "watchers": 5,
+      "watchers": 4,
       "issues": 119,
       "closedIssues": 84,
       "pullRequests": 178,
@@ -2644,13 +2644,13 @@
     }
   ],
   "totals": {
-    "stars": 6915,
+    "stars": 6928,
     "repositories": 61,
-    "forks": 934,
-    "watchers": 66,
-    "issues": 195,
+    "forks": 936,
+    "watchers": 65,
+    "issues": 196,
     "pullRequests": 243,
-    "issueCloseRate": 76.41025641025641,
+    "issueCloseRate": 76.0204081632653,
     "prMergeRate": 74.8971193415638,
     "topLanguage": "TypeScript",
     "languages": {
@@ -2670,19 +2670,19 @@
   "rating": {
     "version": "v2",
     "grade": "SS+",
-    "score": 4985,
+    "score": 4991,
     "nextGrade": "SSS",
     "nextScore": 5000,
-    "progress": 0.99,
+    "progress": 0.994,
     "breakdown": {
       "repositories": 61,
-      "stars": 3457.5,
+      "stars": 3464,
       "commits": 40.6,
       "issues": 0.3,
       "pullRequests": 2.8,
-      "followers": 14.7,
+      "followers": 14.4,
       "contributedRepositories": 96,
-      "forks": 186.8,
+      "forks": 187.2,
       "starMilestone": 1000,
       "averageStars": 100,
       "longevity": 25
