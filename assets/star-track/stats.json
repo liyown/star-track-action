@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-11-15T07:32:15.802Z",
+  "collectedAt": "2026-11-22T07:45:04.594Z",
   "window": {
-    "from": "2025-11-15T07:32:15.802Z",
-    "to": "2026-11-15T07:32:15.802Z"
+    "from": "2025-11-22T07:45:04.594Z",
+    "to": "2026-11-22T07:45:04.594Z"
   },
   "scope": {
     "username": "liyown",
@@ -25,34 +25,6 @@
     "pullRequests": 29,
     "reviews": 1,
     "calendar": [
-      {
-        "date": "2025-11-16",
-        "count": 0
-      },
-      {
-        "date": "2025-11-17",
-        "count": 0
-      },
-      {
-        "date": "2025-11-18",
-        "count": 0
-      },
-      {
-        "date": "2025-11-19",
-        "count": 0
-      },
-      {
-        "date": "2025-11-20",
-        "count": 0
-      },
-      {
-        "date": "2025-11-21",
-        "count": 0
-      },
-      {
-        "date": "2025-11-22",
-        "count": 0
-      },
       {
         "date": "2025-11-23",
         "count": 0
@@ -1484,6 +1456,34 @@
       {
         "date": "2026-11-15",
         "count": 0
+      },
+      {
+        "date": "2026-11-16",
+        "count": 0
+      },
+      {
+        "date": "2026-11-17",
+        "count": 0
+      },
+      {
+        "date": "2026-11-18",
+        "count": 0
+      },
+      {
+        "date": "2026-11-19",
+        "count": 0
+      },
+      {
+        "date": "2026-11-20",
+        "count": 0
+      },
+      {
+        "date": "2026-11-21",
+        "count": 0
+      },
+      {
+        "date": "2026-11-22",
+        "count": 0
       }
     ]
   },
@@ -1531,11 +1531,11 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2672,
+      "stars": 2681,
       "forks": 330,
-      "watchers": 4,
+      "watchers": 5,
       "issues": 119,
-      "closedIssues": 84,
+      "closedIssues": 85,
       "pullRequests": 178,
       "mergedPullRequests": 146,
       "isFork": false,
@@ -1676,7 +1676,7 @@
       "url": "https://github.com/liyown/ai-navigation",
       "language": "TypeScript",
       "stars": 130,
-      "forks": 70,
+      "forks": 69,
       "watchers": 2,
       "issues": 3,
       "closedIssues": 1,
@@ -1711,12 +1711,12 @@
       "description": "TrendPublish: 全自动 AI 内容生成与发布系统 | 微信公众号自动化 | 多源数据抓取 (Twitter/X、网站) | DeepseekAI、千问、讯飞模型 | 智能内容分析排序 | 定时发布 | 多模板支持 | Node.js | TypeScript | AI 技术趋势跟踪工具",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3251,
-      "forks": 455,
+      "stars": 3262,
+      "forks": 458,
       "watchers": 22,
       "issues": 52,
       "closedIssues": 49,
-      "pullRequests": 13,
+      "pullRequests": 15,
       "mergedPullRequests": 8,
       "isFork": false,
       "isArchived": false,
@@ -1765,7 +1765,7 @@
       "description": "一个简单高效的 systemd 服务管理工具，支持自动创建配置文件并智能适配不同类型的服务。",
       "url": "https://github.com/liyown/autoservice",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "watchers": 1,
       "issues": 0,
@@ -1804,9 +1804,9 @@
       "stars": 7,
       "forks": 0,
       "watchers": 0,
-      "issues": 3,
+      "issues": 4,
       "closedIssues": 0,
-      "pullRequests": 9,
+      "pullRequests": 12,
       "mergedPullRequests": 4,
       "isFork": false,
       "isArchived": false,
@@ -2035,7 +2035,7 @@
       "description": "A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM.",
       "url": "https://github.com/liyown/marknative",
       "language": "TypeScript",
-      "stars": 654,
+      "stars": 653,
       "forks": 33,
       "watchers": 4,
       "issues": 4,
@@ -2107,7 +2107,7 @@
       "description": "使用fastapi为AI模型提供推理服务，提供鉴权，错误重试，超时重试，异步任务，任务进度查询，数据校验等",
       "url": "https://github.com/liyown/model-server",
       "language": "Python",
-      "stars": 6,
+      "stars": 7,
       "forks": 3,
       "watchers": 1,
       "issues": 0,
@@ -2595,12 +2595,12 @@
       "description": "TrendPublish: 全自动 AI 内容生成与发布系统 | 微信公众号自动化 | 多源数据抓取 (Twitter/X、网站) | DeepseekAI、千问、讯飞模型 | 智能内容分析排序 | 定时发布 | 多模板支持 | Node.js | TypeScript | AI 技术趋势跟踪工具",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3251,
-      "forks": 455,
+      "stars": 3262,
+      "forks": 458,
       "watchers": 22,
       "issues": 52,
       "closedIssues": 49,
-      "pullRequests": 13,
+      "pullRequests": 15,
       "mergedPullRequests": 8,
       "isFork": false,
       "isArchived": false,
@@ -2613,11 +2613,11 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2672,
+      "stars": 2681,
       "forks": 330,
-      "watchers": 4,
+      "watchers": 5,
       "issues": 119,
-      "closedIssues": 84,
+      "closedIssues": 85,
       "pullRequests": 178,
       "mergedPullRequests": 146,
       "isFork": false,
@@ -2631,7 +2631,7 @@
       "description": "A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM.",
       "url": "https://github.com/liyown/marknative",
       "language": "TypeScript",
-      "stars": 654,
+      "stars": 653,
       "forks": 33,
       "watchers": 4,
       "issues": 4,
@@ -2644,14 +2644,14 @@
     }
   ],
   "totals": {
-    "stars": 6956,
+    "stars": 6977,
     "repositories": 61,
-    "forks": 937,
-    "watchers": 65,
-    "issues": 196,
-    "pullRequests": 246,
-    "issueCloseRate": 75.51020408163265,
-    "prMergeRate": 74.39024390243902,
+    "forks": 939,
+    "watchers": 66,
+    "issues": 197,
+    "pullRequests": 251,
+    "issueCloseRate": 75.63451776649747,
+    "prMergeRate": 72.90836653386454,
     "topLanguage": "TypeScript",
     "languages": {
       "TypeScript": 15,
@@ -2670,19 +2670,19 @@
   "rating": {
     "version": "v2",
     "grade": "SSS",
-    "score": 5012,
+    "score": 5023,
     "nextGrade": null,
     "nextScore": null,
     "progress": 1,
     "breakdown": {
       "repositories": 61,
-      "stars": 3478,
+      "stars": 3488.5,
       "commits": 40.8,
       "issues": 0.3,
       "pullRequests": 2.9,
       "followers": 14.4,
       "contributedRepositories": 102,
-      "forks": 187.4,
+      "forks": 187.8,
       "starMilestone": 1000,
       "averageStars": 100,
       "longevity": 25
