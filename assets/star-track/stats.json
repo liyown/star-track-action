@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-11-22T07:45:04.594Z",
+  "collectedAt": "2026-11-29T08:17:39.827Z",
   "window": {
-    "from": "2025-11-22T07:45:04.594Z",
-    "to": "2026-11-22T07:45:04.594Z"
+    "from": "2025-11-29T08:17:39.827Z",
+    "to": "2026-11-29T08:17:39.827Z"
   },
   "scope": {
     "username": "liyown",
@@ -25,34 +25,6 @@
     "pullRequests": 29,
     "reviews": 1,
     "calendar": [
-      {
-        "date": "2025-11-23",
-        "count": 0
-      },
-      {
-        "date": "2025-11-24",
-        "count": 0
-      },
-      {
-        "date": "2025-11-25",
-        "count": 0
-      },
-      {
-        "date": "2025-11-26",
-        "count": 0
-      },
-      {
-        "date": "2025-11-27",
-        "count": 0
-      },
-      {
-        "date": "2025-11-28",
-        "count": 0
-      },
-      {
-        "date": "2025-11-29",
-        "count": 0
-      },
       {
         "date": "2025-11-30",
         "count": 0
@@ -1484,6 +1456,34 @@
       {
         "date": "2026-11-22",
         "count": 0
+      },
+      {
+        "date": "2026-11-23",
+        "count": 0
+      },
+      {
+        "date": "2026-11-24",
+        "count": 0
+      },
+      {
+        "date": "2026-11-25",
+        "count": 0
+      },
+      {
+        "date": "2026-11-26",
+        "count": 0
+      },
+      {
+        "date": "2026-11-27",
+        "count": 0
+      },
+      {
+        "date": "2026-11-28",
+        "count": 0
+      },
+      {
+        "date": "2026-11-29",
+        "count": 0
       }
     ]
   },
@@ -1531,8 +1531,8 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2681,
-      "forks": 330,
+      "stars": 2685,
+      "forks": 332,
       "watchers": 5,
       "issues": 119,
       "closedIssues": 85,
@@ -1675,7 +1675,7 @@
       "description": "AI 导航是一个现代化的人工智能网站导航系统，致力于帮助用户发现、分享和管理优质的 AI 工具与资源。项目采用最新的 Web 技术栈构建，提供流畅的用户体验和强大的管理功能。",
       "url": "https://github.com/liyown/ai-navigation",
       "language": "TypeScript",
-      "stars": 130,
+      "stars": 131,
       "forks": 69,
       "watchers": 2,
       "issues": 3,
@@ -1711,10 +1711,10 @@
       "description": "TrendPublish: 全自动 AI 内容生成与发布系统 | 微信公众号自动化 | 多源数据抓取 (Twitter/X、网站) | DeepseekAI、千问、讯飞模型 | 智能内容分析排序 | 定时发布 | 多模板支持 | Node.js | TypeScript | AI 技术趋势跟踪工具",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3262,
-      "forks": 458,
+      "stars": 3269,
+      "forks": 459,
       "watchers": 22,
-      "issues": 52,
+      "issues": 53,
       "closedIssues": 49,
       "pullRequests": 15,
       "mergedPullRequests": 8,
@@ -1801,7 +1801,7 @@
       "description": "Build, test, and ship typed DeepSeek Harness plugins — framework, scaffolding, and a verified community Hub.",
       "url": "https://github.com/liyown/dshx",
       "language": "TypeScript",
-      "stars": 7,
+      "stars": 8,
       "forks": 0,
       "watchers": 0,
       "issues": 4,
@@ -2035,7 +2035,7 @@
       "description": "A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM.",
       "url": "https://github.com/liyown/marknative",
       "language": "TypeScript",
-      "stars": 653,
+      "stars": 654,
       "forks": 33,
       "watchers": 4,
       "issues": 4,
@@ -2595,10 +2595,10 @@
       "description": "TrendPublish: 全自动 AI 内容生成与发布系统 | 微信公众号自动化 | 多源数据抓取 (Twitter/X、网站) | DeepseekAI、千问、讯飞模型 | 智能内容分析排序 | 定时发布 | 多模板支持 | Node.js | TypeScript | AI 技术趋势跟踪工具",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3262,
-      "forks": 458,
+      "stars": 3269,
+      "forks": 459,
       "watchers": 22,
-      "issues": 52,
+      "issues": 53,
       "closedIssues": 49,
       "pullRequests": 15,
       "mergedPullRequests": 8,
@@ -2613,8 +2613,8 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2681,
-      "forks": 330,
+      "stars": 2685,
+      "forks": 332,
       "watchers": 5,
       "issues": 119,
       "closedIssues": 85,
@@ -2631,7 +2631,7 @@
       "description": "A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM.",
       "url": "https://github.com/liyown/marknative",
       "language": "TypeScript",
-      "stars": 653,
+      "stars": 654,
       "forks": 33,
       "watchers": 4,
       "issues": 4,
@@ -2644,13 +2644,13 @@
     }
   ],
   "totals": {
-    "stars": 6977,
+    "stars": 6991,
     "repositories": 61,
-    "forks": 939,
+    "forks": 942,
     "watchers": 66,
-    "issues": 197,
+    "issues": 198,
     "pullRequests": 251,
-    "issueCloseRate": 75.63451776649747,
+    "issueCloseRate": 75.25252525252525,
     "prMergeRate": 72.90836653386454,
     "topLanguage": "TypeScript",
     "languages": {
@@ -2670,19 +2670,19 @@
   "rating": {
     "version": "v2",
     "grade": "SSS",
-    "score": 5023,
+    "score": 5030,
     "nextGrade": null,
     "nextScore": null,
     "progress": 1,
     "breakdown": {
       "repositories": 61,
-      "stars": 3488.5,
+      "stars": 3495.5,
       "commits": 40.8,
       "issues": 0.3,
       "pullRequests": 2.9,
       "followers": 14.4,
       "contributedRepositories": 102,
-      "forks": 187.8,
+      "forks": 188.4,
       "starMilestone": 1000,
       "averageStars": 100,
       "longevity": 25
