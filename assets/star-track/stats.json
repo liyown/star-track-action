@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-11-29T08:17:39.827Z",
+  "collectedAt": "2026-12-06T08:31:07.663Z",
   "window": {
-    "from": "2025-11-29T08:17:39.827Z",
-    "to": "2026-11-29T08:17:39.827Z"
+    "from": "2025-12-06T08:31:07.663Z",
+    "to": "2026-12-06T08:31:07.663Z"
   },
   "scope": {
     "username": "liyown",
@@ -18,41 +18,13 @@
     "createdAt": "2019-09-19T05:18:46Z",
     "followers": 48,
     "following": 4,
-    "contributedTo": 51,
-    "contributions": 493,
-    "commits": 408,
+    "contributedTo": 54,
+    "contributions": 524,
+    "commits": 416,
     "issues": 6,
-    "pullRequests": 29,
+    "pullRequests": 35,
     "reviews": 1,
     "calendar": [
-      {
-        "date": "2025-11-30",
-        "count": 0
-      },
-      {
-        "date": "2025-12-01",
-        "count": 0
-      },
-      {
-        "date": "2025-12-02",
-        "count": 0
-      },
-      {
-        "date": "2025-12-03",
-        "count": 0
-      },
-      {
-        "date": "2025-12-04",
-        "count": 0
-      },
-      {
-        "date": "2025-12-05",
-        "count": 0
-      },
-      {
-        "date": "2025-12-06",
-        "count": 0
-      },
       {
         "date": "2025-12-07",
         "count": 0
@@ -1484,6 +1456,34 @@
       {
         "date": "2026-11-29",
         "count": 0
+      },
+      {
+        "date": "2026-11-30",
+        "count": 0
+      },
+      {
+        "date": "2026-12-01",
+        "count": 0
+      },
+      {
+        "date": "2026-12-02",
+        "count": 2
+      },
+      {
+        "date": "2026-12-03",
+        "count": 3
+      },
+      {
+        "date": "2026-12-04",
+        "count": 4
+      },
+      {
+        "date": "2026-12-05",
+        "count": 14
+      },
+      {
+        "date": "2026-12-06",
+        "count": 8
       }
     ]
   },
@@ -1531,12 +1531,12 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2685,
+      "stars": 2694,
       "forks": 332,
       "watchers": 5,
       "issues": 119,
       "closedIssues": 85,
-      "pullRequests": 178,
+      "pullRequests": 179,
       "mergedPullRequests": 146,
       "isFork": false,
       "isArchived": false,
@@ -1675,11 +1675,11 @@
       "description": "AI 导航是一个现代化的人工智能网站导航系统，致力于帮助用户发现、分享和管理优质的 AI 工具与资源。项目采用最新的 Web 技术栈构建，提供流畅的用户体验和强大的管理功能。",
       "url": "https://github.com/liyown/ai-navigation",
       "language": "TypeScript",
-      "stars": 131,
+      "stars": 132,
       "forks": 69,
       "watchers": 2,
       "issues": 3,
-      "closedIssues": 1,
+      "closedIssues": 3,
       "pullRequests": 6,
       "mergedPullRequests": 4,
       "isFork": false,
@@ -1711,13 +1711,13 @@
       "description": "TrendPublish: 全自动 AI 内容生成与发布系统 | 微信公众号自动化 | 多源数据抓取 (Twitter/X、网站) | DeepseekAI、千问、讯飞模型 | 智能内容分析排序 | 定时发布 | 多模板支持 | Node.js | TypeScript | AI 技术趋势跟踪工具",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3269,
-      "forks": 459,
+      "stars": 3277,
+      "forks": 461,
       "watchers": 22,
-      "issues": 53,
-      "closedIssues": 49,
-      "pullRequests": 15,
-      "mergedPullRequests": 8,
+      "issues": 54,
+      "closedIssues": 53,
+      "pullRequests": 24,
+      "mergedPullRequests": 16,
       "isFork": false,
       "isArchived": false,
       "createdAt": "2025-01-13T12:32:39Z"
@@ -1804,7 +1804,7 @@
       "stars": 8,
       "forks": 0,
       "watchers": 0,
-      "issues": 4,
+      "issues": 5,
       "closedIssues": 0,
       "pullRequests": 12,
       "mergedPullRequests": 4,
@@ -1945,10 +1945,10 @@
       "description": "Native image workspace for macOS, Windows and Linux. Manage your image storage, process images, sync libraries and repair article links. Rust desktop, CLI and Agent Skill.",
       "url": "https://github.com/liyown/img",
       "language": "Rust",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "watchers": 0,
-      "issues": 0,
+      "issues": 1,
       "closedIssues": 0,
       "pullRequests": 0,
       "mergedPullRequests": 0,
@@ -2035,7 +2035,7 @@
       "description": "A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM.",
       "url": "https://github.com/liyown/marknative",
       "language": "TypeScript",
-      "stars": 654,
+      "stars": 656,
       "forks": 33,
       "watchers": 4,
       "issues": 4,
@@ -2595,13 +2595,13 @@
       "description": "TrendPublish: 全自动 AI 内容生成与发布系统 | 微信公众号自动化 | 多源数据抓取 (Twitter/X、网站) | DeepseekAI、千问、讯飞模型 | 智能内容分析排序 | 定时发布 | 多模板支持 | Node.js | TypeScript | AI 技术趋势跟踪工具",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3269,
-      "forks": 459,
+      "stars": 3277,
+      "forks": 461,
       "watchers": 22,
-      "issues": 53,
-      "closedIssues": 49,
-      "pullRequests": 15,
-      "mergedPullRequests": 8,
+      "issues": 54,
+      "closedIssues": 53,
+      "pullRequests": 24,
+      "mergedPullRequests": 16,
       "isFork": false,
       "isArchived": false,
       "createdAt": "2025-01-13T12:32:39Z"
@@ -2613,12 +2613,12 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2685,
+      "stars": 2694,
       "forks": 332,
       "watchers": 5,
       "issues": 119,
       "closedIssues": 85,
-      "pullRequests": 178,
+      "pullRequests": 179,
       "mergedPullRequests": 146,
       "isFork": false,
       "isArchived": false,
@@ -2631,7 +2631,7 @@
       "description": "A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM.",
       "url": "https://github.com/liyown/marknative",
       "language": "TypeScript",
-      "stars": 654,
+      "stars": 656,
       "forks": 33,
       "watchers": 4,
       "issues": 4,
@@ -2644,14 +2644,14 @@
     }
   ],
   "totals": {
-    "stars": 6991,
+    "stars": 7012,
     "repositories": 61,
-    "forks": 942,
+    "forks": 944,
     "watchers": 66,
-    "issues": 198,
-    "pullRequests": 251,
-    "issueCloseRate": 75.25252525252525,
-    "prMergeRate": 72.90836653386454,
+    "issues": 201,
+    "pullRequests": 261,
+    "issueCloseRate": 77.11442786069652,
+    "prMergeRate": 73.18007662835248,
     "topLanguage": "TypeScript",
     "languages": {
       "TypeScript": 15,
@@ -2670,19 +2670,19 @@
   "rating": {
     "version": "v2",
     "grade": "SSS",
-    "score": 5030,
+    "score": 5049,
     "nextGrade": null,
     "nextScore": null,
     "progress": 1,
     "breakdown": {
       "repositories": 61,
-      "stars": 3495.5,
-      "commits": 40.8,
+      "stars": 3506,
+      "commits": 41.6,
       "issues": 0.3,
-      "pullRequests": 2.9,
+      "pullRequests": 3.5,
       "followers": 14.4,
-      "contributedRepositories": 102,
-      "forks": 188.4,
+      "contributedRepositories": 108,
+      "forks": 188.8,
       "starMilestone": 1000,
       "averageStars": 100,
       "longevity": 25
