@@ -35,7 +35,12 @@ function load(name: string): Font {
 export class Typography {
   private definitions = new Map<string, string>()
   private sans = load('NotoSansCJKsc-Regular.otf')
-  private latin = load('Inter.ttf').getVariation({ opsz: 14, wght: 450 })
+  private latin = load('Inter.ttf').getVariation({ opsz: 14, wght: 400 })
+  private latinMedium = load('Inter.ttf').getVariation({ opsz: 14, wght: 500 })
+  private latinSemibold = load('Inter.ttf').getVariation({
+    opsz: 32,
+    wght: 600
+  })
   private latinBold = load('Inter.ttf').getVariation({ opsz: 14, wght: 700 })
   private serif = load('SourceSerif4Display-Black.otf')
   private italic = load('SourceSerif4Subhead-It.otf')
@@ -49,19 +54,28 @@ export class Typography {
     display: boolean,
     bold = false,
     italic = false,
-    prose = false
+    prose = false,
+    weight?: 'regular' | 'medium' | 'semibold' | 'bold'
   ): Font {
-    const preferred = prose
-      ? this.prose
-      : italic
-        ? bold
-          ? this.italicBold
-          : this.italic
-        : display
-          ? this.serif
-          : bold
+    const preferred = weight
+      ? weight === 'semibold'
+        ? this.latinSemibold
+        : weight === 'medium'
+          ? this.latinMedium
+          : weight === 'bold'
             ? this.latinBold
             : this.latin
+      : prose
+        ? this.prose
+        : italic
+          ? bold
+            ? this.italicBold
+            : this.italic
+          : display
+            ? this.serif
+            : bold
+              ? this.latinBold
+              : this.latin
     return [...text].every((char) =>
       preferred.hasGlyphForCodePoint(char.codePointAt(0)!)
     )
@@ -79,9 +93,10 @@ export class Typography {
     display = false,
     bold = false,
     italic = false,
-    prose = false
+    prose = false,
+    weight?: 'regular' | 'medium' | 'semibold' | 'bold'
   ): number {
-    const font = this.font(text, display, bold, italic, prose)
+    const font = this.font(text, display, bold, italic, prose, weight)
     return (font.layout(text).advanceWidth * size) / font.unitsPerEm
   }
 
@@ -92,15 +107,23 @@ export class Typography {
     display = false,
     bold = false,
     italic = false,
-    prose = false
+    prose = false,
+    weight?: 'regular' | 'medium' | 'semibold' | 'bold'
   ): string {
-    if (this.width(text, size, display, bold, italic, prose) <= maxWidth)
+    if (this.width(text, size, display, bold, italic, prose, weight) <= maxWidth)
       return text
     const chars = [...text]
     while (
       chars.length &&
-      this.width(`${chars.join('')}…`, size, display, bold, italic, prose) >
-        maxWidth
+      this.width(
+        `${chars.join('')}…`,
+        size,
+        display,
+        bold,
+        italic,
+        prose,
+        weight
+      ) > maxWidth
     )
       chars.pop()
     return `${chars.join('')}…`
@@ -117,6 +140,7 @@ export class Typography {
       bold?: boolean
       italic?: boolean
       prose?: boolean
+      weight?: 'regular' | 'medium' | 'semibold' | 'bold'
       maxWidth?: number
       align?: 'left' | 'right'
       shrink?: boolean
@@ -127,6 +151,7 @@ export class Typography {
     const bold = options.bold ?? false
     const italic = options.italic ?? false
     const prose = options.prose ?? false
+    const weight = options.weight
     if (options.maxWidth) {
       if (options.shrink)
         size = Math.max(
@@ -134,7 +159,10 @@ export class Typography {
           Math.min(
             size,
             (size * options.maxWidth) /
-              Math.max(1, this.width(text, size, display, bold, italic, prose))
+              Math.max(
+                1,
+                this.width(text, size, display, bold, italic, prose, weight)
+              )
           )
         )
       text = this.fit(
@@ -144,10 +172,11 @@ export class Typography {
         display,
         bold,
         italic,
-        prose
+        prose,
+        weight
       )
     }
-    const font = this.font(text, display, bold, italic, prose)
+    const font = this.font(text, display, bold, italic, prose, weight)
     const run = font.layout(text)
     const scale = size / font.unitsPerEm
     if (options.align === 'right') x -= run.advanceWidth * scale
@@ -156,7 +185,29 @@ export class Typography {
     for (let i = 0; i < run.glyphs.length; i++) {
       const glyph = run.glyphs[i]
       const position = run.positions[i]
-      const id = `${font === this.prose ? 'p' : font === this.chineseProse ? 'q' : font === this.italicBold ? 'j' : font === this.italic ? 'i' : font === this.serif ? 'd' : font === this.chineseSerif ? 'c' : font === this.latinBold ? 'b' : font === this.latin ? 'l' : 's'}${glyph.id}`
+      const prefix =
+        font === this.latinSemibold
+          ? 'k'
+          : font === this.latinMedium
+            ? 'm'
+            : font === this.prose
+              ? 'p'
+              : font === this.chineseProse
+                ? 'q'
+                : font === this.italicBold
+                  ? 'j'
+                  : font === this.italic
+                    ? 'i'
+                    : font === this.serif
+                      ? 'd'
+                      : font === this.chineseSerif
+                        ? 'c'
+                        : font === this.latinBold
+                          ? 'b'
+                          : font === this.latin
+                            ? 'l'
+                            : 's'
+      const id = `${prefix}${glyph.id}`
       if (!this.definitions.has(id))
         this.definitions.set(id, `<path id="${id}" d="${glyph.path.toSVG()}"/>`)
       parts.push(

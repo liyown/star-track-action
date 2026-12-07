@@ -54,7 +54,8 @@ export const configSchema = z
       .object({
         theme: z.enum(['auto', 'light', 'dark']).default('auto'),
         locale: z.enum(['zh-CN', 'en']).default('zh-CN'),
-        title: copy(80).default('OPEN SOURCE PROFILE')
+        title: copy(80).default('Open Source Overview'),
+        footer: z.enum(['full', 'minimal', 'none']).default('full')
       })
       .strict()
       .default({}),

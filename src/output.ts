@@ -112,7 +112,8 @@ export function readmeBlock(snapshot: Snapshot, config: Config): string {
     '</picture>',
     ''
   )
-  if (snapshot.featured.length)
+  const footer = config.appearance.footer
+  if (footer === 'full' && snapshot.featured.length)
     lines.push(
       snapshot.featured
         .map(
@@ -122,18 +123,18 @@ export function readmeBlock(snapshot: Snapshot, config: Config): string {
         .join(' · '),
       ''
     )
-  lines.push(
-    `<details>`,
-    `<summary>${en ? 'Statistics and scoring details' : '查看统计与评分明细'}</summary>`,
-    '',
-    `[${en ? 'Read the full report' : '完整统计报告'}](${relativeUrl(path.join(config.output.directory, 'summary.md'), config.output.readme)}) · [JSON](${relativeUrl(path.join(config.output.directory, 'stats.json'), config.output.readme)})`,
-    '',
-    '</details>',
-    '',
-    '<!-- prettier-ignore-end -->',
-    '',
-    END
-  )
+  if (footer !== 'none') {
+    lines.push(
+      `<details>`,
+      `<summary>${en ? 'Statistics and scoring details' : '查看统计与评分明细'}</summary>`,
+      '',
+      `[${en ? 'Read the full report' : '完整统计报告'}](${relativeUrl(path.join(config.output.directory, 'summary.md'), config.output.readme)}) · [JSON](${relativeUrl(path.join(config.output.directory, 'stats.json'), config.output.readme)})`,
+      '',
+      '</details>',
+      ''
+    )
+  }
+  lines.push('<!-- prettier-ignore-end -->', '', END)
   return lines.join('\n')
 }
 
