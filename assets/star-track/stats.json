@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-12-06T08:31:07.663Z",
+  "collectedAt": "2026-12-13T14:07:44.482Z",
   "window": {
-    "from": "2025-12-06T08:31:07.663Z",
-    "to": "2026-12-06T08:31:07.663Z"
+    "from": "2025-12-13T14:07:44.482Z",
+    "to": "2026-12-13T14:07:44.482Z"
   },
   "scope": {
     "username": "liyown",
@@ -18,41 +18,13 @@
     "createdAt": "2019-09-19T05:18:46Z",
     "followers": 48,
     "following": 4,
-    "contributedTo": 54,
-    "contributions": 524,
-    "commits": 416,
+    "contributedTo": 55,
+    "contributions": 624,
+    "commits": 432,
     "issues": 6,
-    "pullRequests": 35,
+    "pullRequests": 45,
     "reviews": 1,
     "calendar": [
-      {
-        "date": "2025-12-07",
-        "count": 0
-      },
-      {
-        "date": "2025-12-08",
-        "count": 0
-      },
-      {
-        "date": "2025-12-09",
-        "count": 0
-      },
-      {
-        "date": "2025-12-10",
-        "count": 0
-      },
-      {
-        "date": "2025-12-11",
-        "count": 0
-      },
-      {
-        "date": "2025-12-12",
-        "count": 0
-      },
-      {
-        "date": "2025-12-13",
-        "count": 0
-      },
       {
         "date": "2025-12-14",
         "count": 0
@@ -887,7 +859,7 @@
       },
       {
         "date": "2026-07-10",
-        "count": 15
+        "count": 14
       },
       {
         "date": "2026-07-11",
@@ -1275,7 +1247,7 @@
       },
       {
         "date": "2026-10-15",
-        "count": 5
+        "count": 4
       },
       {
         "date": "2026-10-16",
@@ -1307,7 +1279,7 @@
       },
       {
         "date": "2026-10-23",
-        "count": 29
+        "count": 28
       },
       {
         "date": "2026-10-24",
@@ -1484,6 +1456,34 @@
       {
         "date": "2026-12-06",
         "count": 8
+      },
+      {
+        "date": "2026-12-07",
+        "count": 1
+      },
+      {
+        "date": "2026-12-08",
+        "count": 4
+      },
+      {
+        "date": "2026-12-09",
+        "count": 5
+      },
+      {
+        "date": "2026-12-10",
+        "count": 6
+      },
+      {
+        "date": "2026-12-11",
+        "count": 24
+      },
+      {
+        "date": "2026-12-12",
+        "count": 10
+      },
+      {
+        "date": "2026-12-13",
+        "count": 53
       }
     ]
   },
@@ -1531,8 +1531,8 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2694,
-      "forks": 332,
+      "stars": 2701,
+      "forks": 336,
       "watchers": 5,
       "issues": 119,
       "closedIssues": 85,
@@ -1586,7 +1586,7 @@
       "url": "https://github.com/Afilmory/docker",
       "language": "Dockerfile",
       "stars": 45,
-      "forks": 32,
+      "forks": 31,
       "watchers": 0,
       "issues": 7,
       "closedIssues": 2,
@@ -1654,7 +1654,7 @@
       "name": "ai-nav-extension",
       "owner": "liyown",
       "fullName": "liyown/ai-nav-extension",
-      "description": "AI Nav 网站提交插件是 [AI Navigation](https://github.com/OpenAISpace/ai-navigation) 项目的配套 Chrome 扩展，用于快速收藏和提交 AI 相关网站。插件采用现代化的设计理念，提供流畅的用户体验和便捷的操作方式。",
+      "description": "Companion Chrome extension for AI Navigation to bookmark and submit AI tools in one click.",
       "url": "https://github.com/liyown/ai-nav-extension",
       "language": "JavaScript",
       "stars": 2,
@@ -1669,31 +1669,13 @@
       "createdAt": "2025-02-21T02:06:34Z"
     },
     {
-      "name": "ai-navigation",
-      "owner": "liyown",
-      "fullName": "liyown/ai-navigation",
-      "description": "AI 导航是一个现代化的人工智能网站导航系统，致力于帮助用户发现、分享和管理优质的 AI 工具与资源。项目采用最新的 Web 技术栈构建，提供流畅的用户体验和强大的管理功能。",
-      "url": "https://github.com/liyown/ai-navigation",
-      "language": "TypeScript",
-      "stars": 132,
-      "forks": 69,
-      "watchers": 2,
-      "issues": 3,
-      "closedIssues": 3,
-      "pullRequests": 6,
-      "mergedPullRequests": 4,
-      "isFork": false,
-      "isArchived": false,
-      "createdAt": "2024-12-03T03:51:51Z"
-    },
-    {
       "name": "ai-search4ai-go",
       "owner": "liyown",
       "fullName": "liyown/ai-search4ai-go",
-      "description": "Search4AI-Go 是一个用 Go 语言实现的 AI 搜索代理服务，它允许大型语言模型通过 API 调用来获取实时互联网信息",
+      "description": "A Go search proxy enabling LLMs to fetch real-time web information via API.",
       "url": "https://github.com/liyown/ai-search4ai-go",
       "language": "Go",
-      "stars": 74,
+      "stars": 75,
       "forks": 6,
       "watchers": 3,
       "issues": 0,
@@ -1708,16 +1690,16 @@
       "name": "ai-trend-publish",
       "owner": "liyown",
       "fullName": "liyown/ai-trend-publish",
-      "description": "TrendPublish: 全自动 AI 内容生成与发布系统 | 微信公众号自动化 | 多源数据抓取 (Twitter/X、网站) | DeepseekAI、千问、讯飞模型 | 智能内容分析排序 | 定时发布 | 多模板支持 | Node.js | TypeScript | AI 技术趋势跟踪工具",
+      "description": "Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing.",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3277,
-      "forks": 461,
+      "stars": 3282,
+      "forks": 460,
       "watchers": 22,
       "issues": 54,
       "closedIssues": 53,
-      "pullRequests": 24,
-      "mergedPullRequests": 16,
+      "pullRequests": 29,
+      "mergedPullRequests": 21,
       "isFork": false,
       "isArchived": false,
       "createdAt": "2025-01-13T12:32:39Z"
@@ -1801,10 +1783,10 @@
       "description": "Build, test, and ship typed DeepSeek Harness plugins — framework, scaffolding, and a verified community Hub.",
       "url": "https://github.com/liyown/dshx",
       "language": "TypeScript",
-      "stars": 8,
+      "stars": 9,
       "forks": 0,
       "watchers": 0,
-      "issues": 5,
+      "issues": 4,
       "closedIssues": 0,
       "pullRequests": 12,
       "mergedPullRequests": 4,
@@ -1834,7 +1816,7 @@
       "name": "FlowBFF",
       "owner": "liyown",
       "fullName": "liyown/FlowBFF",
-      "description": "FlowBFF 是一个高可配置的 BFF（Backend for Frontend）框架，旨在简化前后端之间的复杂交互，提供灵活的工作流编排能力。通过直观的可视化编辑器，开发者可以轻松设计和配置 API 的工作流逻辑，实现数据聚合、转换、缓存等复杂操作。FlowBFF 集成了强大的执行引擎、缓存系统和日志管理，支持高并发、低延迟的 API 请求处理。",
+      "description": "Configurable Backend-for-Frontend (BFF) framework with visual API workflow orchestration and caching.",
       "url": "https://github.com/liyown/FlowBFF",
       "language": "—",
       "stars": 1,
@@ -1885,24 +1867,6 @@
       "createdAt": "2026-06-13T11:43:58Z"
     },
     {
-      "name": "homebrew-tap",
-      "owner": "liyown",
-      "fullName": "liyown/homebrew-tap",
-      "description": "Homebrew formulae for liyown tools, updated by release workflows",
-      "url": "https://github.com/liyown/homebrew-tap",
-      "language": "Ruby",
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "issues": 0,
-      "closedIssues": 0,
-      "pullRequests": 0,
-      "mergedPullRequests": 0,
-      "isFork": false,
-      "isArchived": false,
-      "createdAt": "2026-10-15T13:05:03Z"
-    },
-    {
       "name": "honor-card",
       "owner": "liyown",
       "fullName": "liyown/honor-card",
@@ -1937,24 +1901,6 @@
       "isFork": false,
       "isArchived": false,
       "createdAt": "2023-05-29T08:35:11Z"
-    },
-    {
-      "name": "img",
-      "owner": "liyown",
-      "fullName": "liyown/img",
-      "description": "Native image workspace for macOS, Windows and Linux. Manage your image storage, process images, sync libraries and repair article links. Rust desktop, CLI and Agent Skill.",
-      "url": "https://github.com/liyown/img",
-      "language": "Rust",
-      "stars": 3,
-      "forks": 0,
-      "watchers": 0,
-      "issues": 1,
-      "closedIssues": 0,
-      "pullRequests": 0,
-      "mergedPullRequests": 0,
-      "isFork": false,
-      "isArchived": false,
-      "createdAt": "2026-07-10T08:09:23Z"
     },
     {
       "name": "json-trans",
@@ -2050,7 +1996,7 @@
       "name": "mcp-Interactivebrokers",
       "owner": "liyown",
       "fullName": "liyown/mcp-Interactivebrokers",
-      "description": "这是一个基于 FastAPI 和 FastMCP 的 Interactive Brokers API 包装器，提供了简单易用的 REST API 接口来与 Interactive Brokers 进行交互。",
+      "description": "REST and MCP wrapper for the Interactive Brokers API built with FastAPI and FastMCP.",
       "url": "https://github.com/liyown/mcp-Interactivebrokers",
       "language": "Python",
       "stars": 0,
@@ -2076,8 +2022,8 @@
       "watchers": 0,
       "issues": 0,
       "closedIssues": 0,
-      "pullRequests": 0,
-      "mergedPullRequests": 0,
+      "pullRequests": 3,
+      "mergedPullRequests": 2,
       "isFork": false,
       "isArchived": false,
       "createdAt": "2026-10-15T12:04:51Z"
@@ -2104,7 +2050,7 @@
       "name": "model-server",
       "owner": "liyown",
       "fullName": "liyown/model-server",
-      "description": "使用fastapi为AI模型提供推理服务，提供鉴权，错误重试，超时重试，异步任务，任务进度查询，数据校验等",
+      "description": "FastAPI inference server for AI models with auth, retries, async tasks, and progress tracking.",
       "url": "https://github.com/liyown/model-server",
       "language": "Python",
       "stars": 7,
@@ -2122,10 +2068,10 @@
       "name": "nextjs_stream_demo",
       "owner": "liyown",
       "fullName": "liyown/nextjs_stream_demo",
-      "description": "Next.js流式传输和Suspense原理演示  📚 从原理到实践，深入解析Next.js流式渲染技术。通过对比演示$RC函数和 self.__next_f队列两种实现方式，帮助开发者理解React现代渲染机制的底层原理。  ✨ 主要特点: 实现了两种流式传输方案的对比演示。完整展示HTTP分块传输的工作原理。包含详细的教程文档和注释 🧠 无论你是React进阶学习者，还是对现代SSR渲染技术感兴趣的开发者，这个项目都能帮助你深入理解Next.js如何优化用户体验和提高应用性能。",
+      "description": "Interactive breakdown of Next.js streaming SSR and Suspense internals ($RC and self.__next_f).",
       "url": "https://github.com/liyown/nextjs_stream_demo",
       "language": "JavaScript",
-      "stars": 27,
+      "stars": 25,
       "forks": 0,
       "watchers": 1,
       "issues": 0,
@@ -2194,7 +2140,7 @@
       "name": "shiro-applet",
       "owner": "liyown",
       "fullName": "liyown/shiro-applet",
-      "description": "适用于mx-sapce的小程序展示端",
+      "description": "Mini-program client for mx-space.",
       "url": "https://github.com/liyown/shiro-applet",
       "language": "JavaScript",
       "stars": 1,
@@ -2230,7 +2176,7 @@
       "name": "show-projects-action",
       "owner": "liyown",
       "fullName": "liyown/show-projects-action",
-      "description": "一个 GitHub Action，用于在 README 中展示组织或用户的项目列表。",
+      "description": "A GitHub Action to render user or organization repositories in README as a sortable list or table.",
       "url": "https://github.com/liyown/show-projects-action",
       "language": "TypeScript",
       "stars": 1,
@@ -2392,7 +2338,7 @@
       "name": "star-track-action",
       "owner": "liyown",
       "fullName": "liyown/star-track-action",
-      "description": "自动为你的README生成一张的GitHub统计卡片，通过这个GitHub Action展示你的开源贡献和活动数据",
+      "description": "Generate minimal, theme-aware GitHub open-source profile SVG cards via GitHub Actions.",
       "url": "https://github.com/liyown/star-track-action",
       "language": "TypeScript",
       "stars": 3,
@@ -2572,7 +2518,7 @@
       "name": "XHSSpec",
       "owner": "liyown",
       "fullName": "liyown/XHSSpec",
-      "description": "一套规范驱动 AI 的小红书运营系统——输入主题，AI 帮你写选题、生成文案、设计封面、分析数据、复盘、沉淀知识库、文章系列续写、自动优化等等",
+      "description": "Spec-driven AI workflow for Xiaohongshu: ideation, copywriting, cover generation, and analytics.",
       "url": "https://github.com/liyown/XHSSpec",
       "language": "TypeScript",
       "stars": 47,
@@ -2592,16 +2538,16 @@
       "name": "ai-trend-publish",
       "owner": "liyown",
       "fullName": "liyown/ai-trend-publish",
-      "description": "TrendPublish: 全自动 AI 内容生成与发布系统 | 微信公众号自动化 | 多源数据抓取 (Twitter/X、网站) | DeepseekAI、千问、讯飞模型 | 智能内容分析排序 | 定时发布 | 多模板支持 | Node.js | TypeScript | AI 技术趋势跟踪工具",
+      "description": "Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing.",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3277,
-      "forks": 461,
+      "stars": 3282,
+      "forks": 460,
       "watchers": 22,
       "issues": 54,
       "closedIssues": 53,
-      "pullRequests": 24,
-      "mergedPullRequests": 16,
+      "pullRequests": 29,
+      "mergedPullRequests": 21,
       "isFork": false,
       "isArchived": false,
       "createdAt": "2025-01-13T12:32:39Z"
@@ -2613,8 +2559,8 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2694,
-      "forks": 332,
+      "stars": 2701,
+      "forks": 336,
       "watchers": 5,
       "issues": 119,
       "closedIssues": 85,
@@ -2644,23 +2590,21 @@
     }
   ],
   "totals": {
-    "stars": 7012,
-    "repositories": 61,
-    "forks": 944,
-    "watchers": 66,
-    "issues": 201,
-    "pullRequests": 261,
-    "issueCloseRate": 77.11442786069652,
-    "prMergeRate": 73.18007662835248,
+    "stars": 6889,
+    "repositories": 58,
+    "forks": 877,
+    "watchers": 64,
+    "issues": 196,
+    "pullRequests": 263,
+    "issueCloseRate": 77.55102040816327,
+    "prMergeRate": 73.76425855513308,
     "topLanguage": "TypeScript",
     "languages": {
-      "TypeScript": 15,
+      "TypeScript": 14,
       "Dockerfile": 1,
       "Go": 5,
       "Python": 10,
       "JavaScript": 6,
-      "Ruby": 1,
-      "Rust": 1,
       "Shell": 1,
       "C": 2,
       "Java": 7,
@@ -2669,20 +2613,20 @@
   },
   "rating": {
     "version": "v2",
-    "grade": "SSS",
-    "score": 5049,
-    "nextGrade": null,
-    "nextScore": null,
-    "progress": 1,
+    "grade": "SS+",
+    "score": 4975,
+    "nextGrade": "SSS",
+    "nextScore": 5000,
+    "progress": 0.9833333333333333,
     "breakdown": {
-      "repositories": 61,
-      "stars": 3506,
-      "commits": 41.6,
+      "repositories": 58,
+      "stars": 3444.5,
+      "commits": 43.2,
       "issues": 0.3,
-      "pullRequests": 3.5,
+      "pullRequests": 4.5,
       "followers": 14.4,
-      "contributedRepositories": 108,
-      "forks": 188.8,
+      "contributedRepositories": 110,
+      "forks": 175.4,
       "starMilestone": 1000,
       "averageStars": 100,
       "longevity": 25
