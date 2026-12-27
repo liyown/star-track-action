@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceKey": "78d9b481aa83d5ec",
-  "collectedAt": "2026-12-20T05:53:37.674Z",
+  "collectedAt": "2026-12-27T06:50:25.163Z",
   "window": {
-    "from": "2025-12-20T05:53:37.674Z",
-    "to": "2026-12-20T05:53:37.674Z"
+    "from": "2025-12-27T06:50:25.163Z",
+    "to": "2026-12-27T06:50:25.163Z"
   },
   "scope": {
     "username": "liyown",
@@ -19,40 +19,12 @@
     "followers": 48,
     "following": 4,
     "contributedTo": 57,
-    "contributions": 735,
+    "contributions": 769,
     "commits": 438,
     "issues": 7,
-    "pullRequests": 54,
+    "pullRequests": 56,
     "reviews": 1,
     "calendar": [
-      {
-        "date": "2025-12-21",
-        "count": 0
-      },
-      {
-        "date": "2025-12-22",
-        "count": 0
-      },
-      {
-        "date": "2025-12-23",
-        "count": 0
-      },
-      {
-        "date": "2025-12-24",
-        "count": 1
-      },
-      {
-        "date": "2025-12-25",
-        "count": 0
-      },
-      {
-        "date": "2025-12-26",
-        "count": 0
-      },
-      {
-        "date": "2025-12-27",
-        "count": 0
-      },
       {
         "date": "2025-12-28",
         "count": 0
@@ -1483,7 +1455,35 @@
       },
       {
         "date": "2026-12-20",
+        "count": 10
+      },
+      {
+        "date": "2026-12-21",
+        "count": 3
+      },
+      {
+        "date": "2026-12-22",
+        "count": 2
+      },
+      {
+        "date": "2026-12-23",
+        "count": 5
+      },
+      {
+        "date": "2026-12-24",
+        "count": 5
+      },
+      {
+        "date": "2026-12-25",
         "count": 9
+      },
+      {
+        "date": "2026-12-26",
+        "count": 10
+      },
+      {
+        "date": "2026-12-27",
+        "count": 1
       }
     ]
   },
@@ -1531,13 +1531,13 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2702,
+      "stars": 2703,
       "forks": 337,
       "watchers": 5,
-      "issues": 118,
+      "issues": 119,
       "closedIssues": 84,
-      "pullRequests": 179,
-      "mergedPullRequests": 146,
+      "pullRequests": 184,
+      "mergedPullRequests": 152,
       "isFork": false,
       "isArchived": false,
       "createdAt": "2025-06-05T05:16:03Z"
@@ -1693,13 +1693,13 @@
       "description": "Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing.",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3291,
+      "stars": 3295,
       "forks": 461,
       "watchers": 22,
       "issues": 54,
       "closedIssues": 53,
-      "pullRequests": 36,
-      "mergedPullRequests": 28,
+      "pullRequests": 39,
+      "mergedPullRequests": 31,
       "isFork": false,
       "isArchived": false,
       "createdAt": "2025-01-13T12:32:39Z"
@@ -1786,9 +1786,9 @@
       "stars": 9,
       "forks": 0,
       "watchers": 0,
-      "issues": 4,
+      "issues": 5,
       "closedIssues": 0,
-      "pullRequests": 12,
+      "pullRequests": 13,
       "mergedPullRequests": 4,
       "isFork": false,
       "isArchived": false,
@@ -2179,7 +2179,7 @@
       "description": "A GitHub Action to render user or organization repositories in README as a sortable list or table.",
       "url": "https://github.com/liyown/show-projects-action",
       "language": "TypeScript",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "watchers": 0,
       "issues": 0,
@@ -2541,13 +2541,13 @@
       "description": "Automated AI content pipeline: multi-source trend fetching, LLM ranking, and scheduled WeChat Official Account publishing.",
       "url": "https://github.com/liyown/ai-trend-publish",
       "language": "TypeScript",
-      "stars": 3291,
+      "stars": 3295,
       "forks": 461,
       "watchers": 22,
       "issues": 54,
       "closedIssues": 53,
-      "pullRequests": 36,
-      "mergedPullRequests": 28,
+      "pullRequests": 39,
+      "mergedPullRequests": 31,
       "isFork": false,
       "isArchived": false,
       "createdAt": "2025-01-13T12:32:39Z"
@@ -2559,13 +2559,13 @@
       "description": "Modern photo gallery for photographers, with S3/GitHub sync, EXIF details, maps, and a WebGL viewer.",
       "url": "https://github.com/Afilmory/afilmory",
       "language": "TypeScript",
-      "stars": 2702,
+      "stars": 2703,
       "forks": 337,
       "watchers": 5,
-      "issues": 118,
+      "issues": 119,
       "closedIssues": 84,
-      "pullRequests": 179,
-      "mergedPullRequests": 146,
+      "pullRequests": 184,
+      "mergedPullRequests": 152,
       "isFork": false,
       "isArchived": false,
       "createdAt": "2025-06-05T05:16:03Z"
@@ -2590,14 +2590,14 @@
     }
   ],
   "totals": {
-    "stars": 6896,
+    "stars": 6902,
     "repositories": 58,
     "forks": 879,
     "watchers": 64,
-    "issues": 195,
-    "pullRequests": 270,
-    "issueCloseRate": 77.43589743589745,
-    "prMergeRate": 74.44444444444444,
+    "issues": 197,
+    "pullRequests": 279,
+    "issueCloseRate": 76.6497461928934,
+    "prMergeRate": 75.26881720430107,
     "topLanguage": "TypeScript",
     "languages": {
       "TypeScript": 14,
@@ -2614,16 +2614,16 @@
   "rating": {
     "version": "v2",
     "grade": "SS+",
-    "score": 4985,
+    "score": 4988,
     "nextGrade": "SSS",
     "nextScore": 5000,
-    "progress": 0.99,
+    "progress": 0.992,
     "breakdown": {
       "repositories": 58,
-      "stars": 3448,
+      "stars": 3451,
       "commits": 43.8,
       "issues": 0.35,
-      "pullRequests": 5.4,
+      "pullRequests": 5.6,
       "followers": 14.4,
       "contributedRepositories": 114,
       "forks": 175.8,
